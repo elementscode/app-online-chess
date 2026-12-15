@@ -1,0 +1,22 @@
+{
+  "base": "http://localhost:4114",
+  "out": "/Users/cmather/elements/projects/demos/_shots/online-chess",
+  "debugPort": 9414,
+  "steps": [
+    { "goto": "/signin" },
+    { "type": "input[name=username]", "text": "ada" },
+    { "type": "input[name=password]", "text": "checkmoss" },
+    { "click": "button[type=submit]" },
+    { "wait": 2500 },
+    { "goto": "/", "settle": 2500 },
+    { "shot": "lobby" },
+    { "eval": "location.href = [...document.querySelectorAll('a')].find(a => a.href.includes('/games/')).href" },
+    { "wait": 3500 },
+    { "shot": "game" },
+    { "goto": "/players/ada", "settle": 2000 },
+    { "shot": "profile" },
+    { "eval": "location.href = [...document.querySelectorAll('a')].filter(a => a.textContent.trim() === 'Replay')[0].href.split('?')[0]" },
+    { "wait": 3500 },
+    { "shot": "replay" }
+  ]
+}

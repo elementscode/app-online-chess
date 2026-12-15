@@ -1,0 +1,82 @@
+{
+  "app": "checkmoss",
+  "slug": "online-chess",
+  "name": "Online Chess",
+  "kind": "online chess site",
+  "lede": "An open source online chess site for a chess club or a group of friends, with a lobby of open challenges, live games with clocks, ratings and replays of finished games. You customize the online chess site with your AI agent as your club's needs change.",
+  "features": [
+    {
+      "title": "Lobby",
+      "text": "A player posts a challenge at 3+2, 5+0 or 10+0. The first player to accept gets the other color, and both players go to the board."
+    },
+    {
+      "title": "Live games",
+      "text": "Each move appears on the opponent's board at once, along with both clocks. The server accepts only legal moves."
+    },
+    {
+      "title": "Draws and resignation",
+      "text": "A player offers a draw, and the opponent accepts or declines. A player can also resign."
+    },
+    {
+      "title": "Spectators",
+      "text": "Anyone signed in can watch a game in progress from the lobby and see its moves as they are played."
+    },
+    {
+      "title": "Ratings",
+      "text": "A result changes both players' ratings. Each player's profile shows the rating, the record and every game played."
+    },
+    {
+      "title": "Replays",
+      "text": "A finished game opens on its final position. The move list and the arrow buttons step through the game from the first move."
+    }
+  ],
+  "shots": [
+    {
+      "key": "lobby",
+      "label": "Lobby",
+      "text": "The open challenges, the games in progress and the players who are online."
+    },
+    {
+      "key": "game",
+      "label": "Live game",
+      "text": "A game in progress with both clocks, the last move highlighted and the move list."
+    },
+    {
+      "key": "profile",
+      "label": "Player profile",
+      "text": "A player's rating, record and every game played, with a replay button on each finished game."
+    },
+    {
+      "key": "replay",
+      "label": "Replay",
+      "text": "A finished game on its final position, with the result and each player's rating change."
+    }
+  ],
+  "requests": [
+    "Add a chat box to the right of the board so the two players can talk during a game.",
+    "Add a leaderboard page that lists the players by rating.",
+    "Add a 15+10 time control to the lobby."
+  ],
+  "parts": [
+    {
+      "title": "Channels",
+      "text": "Each move, draw offer and resignation reaches both players and every spectator, and the lobby's challenges and online players update on every open lobby."
+    },
+    {
+      "title": "RPC functions",
+      "text": "The board calls server functions to move, offer a draw and resign, and the server checks each move is legal."
+    },
+    {
+      "title": "Sign-in and sessions",
+      "text": "Players create an account with a username and sign in with the username or the email."
+    },
+    {
+      "title": "Jobs and cron",
+      "text": "A job runs every minute and ends the games where a clock ran out."
+    },
+    {
+      "title": "Migrations",
+      "text": "SQL files define the tables and the sample players and games, and the build applies each file."
+    }
+  ]
+}

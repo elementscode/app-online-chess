@@ -11,7 +11,7 @@ function onSignout() {
 
 <Layout (title: string, width: string = "")>
   <head>
-    <title>{title} · checkmoss</title>
+    <title>{title} · Online Chess</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
@@ -20,12 +20,10 @@ function onSignout() {
       <div class={["page-shell row site-header-inner", width]}>
         <a href="/" class="site-brand row">
           <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
-            <rect x="2" y="2" width="9" height="9" rx="1.5" fill="currentColor" />
-            <rect x="13" y="13" width="9" height="9" rx="1.5" fill="currentColor" />
-            <rect x="13" y="2" width="9" height="9" rx="1.5" fill="currentColor" opacity="0.28" />
-            <rect x="2" y="13" width="9" height="9" rx="1.5" fill="currentColor" opacity="0.28" />
+            <rect width="24" height="24" rx="4.5" fill="currentColor" />
+            <path d="M9.5 6.6 L15.1 12 L9.5 17.4" stroke="#fff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
           </svg>
-          checkmoss
+          Online Chess
         </a>
         <nav class="site-nav cluster is-md">
           <a e:if={session.isLoggedIn()} href="/">Play</a>
