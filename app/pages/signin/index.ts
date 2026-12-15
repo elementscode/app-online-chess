@@ -9,7 +9,7 @@ export default function route(req: Request, res: Response) {
 
   let demo = db.query<DemoPlayer>`
     select id, handle, rating from users
-     where email like '%@checkmoss.dev'
+     where email like '%@example.com'
      order by handle
   `.all();
 

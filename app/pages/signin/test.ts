@@ -5,7 +5,7 @@ test("signin page", () => {
   test("renders for a signed-out visitor", () => {
     // Handles and emails are unique and other test files insert players too.
     let handle = `yuki_${crypto.randomUUID().slice(0, 8)}`;
-    db.query`insert into users (handle, email, passwordHash) values (${handle}, ${handle + "@checkmoss.dev"}, 'x')`;
+    db.query`insert into users (handle, email, passwordHash) values (${handle}, ${handle + "@example.com"}, 'x')`;
 
     let page = route({ params: {}, query: {} } as any, {} as any);
 

@@ -21,7 +21,7 @@ interface SigninForm {
   error: string;
 }
 
-export const DEMO_PASSWORD = "checkmoss";
+export const DEMO_PASSWORD = "demo";
 
 function onSubmit(form: SigninForm) {
   try {

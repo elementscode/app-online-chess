@@ -2,10 +2,10 @@
 
 insert into users (handle, email, passwordHash, rating)
      values
-       ('ada', 'ada@checkmoss.dev', crypt('checkmoss', genSalt('bf', 12)), 1500),
-       ('boris', 'boris@checkmoss.dev', crypt('checkmoss', genSalt('bf', 12)), 1500),
-       ('chen', 'chen@checkmoss.dev', crypt('checkmoss', genSalt('bf', 12)), 1500),
-       ('dara', 'dara@checkmoss.dev', crypt('checkmoss', genSalt('bf', 12)), 1500);
+       ('ada', 'ada@example.com', crypt('demo', genSalt('bf', 12)), 1500),
+       ('boris', 'boris@example.com', crypt('demo', genSalt('bf', 12)), 1500),
+       ('chen', 'chen@example.com', crypt('demo', genSalt('bf', 12)), 1500),
+       ('dara', 'dara@example.com', crypt('demo', genSalt('bf', 12)), 1500);
 
 insert into games (whiteId, blackId, initialMs, incrementMs, moves, clocks, whiteMs, blackMs, lastMoveAt, status, result, reason, whiteRating, blackRating, whiteDelta, blackDelta, createdAt, endedAt)
      select w.id, b.id, 300000, 0, array['e4', 'e5', 'Bc4', 'Nc6', 'Qh5', 'Nf6', 'Qxf7#']::text[], array[298500, 297800, 288000, 293862, 280313, 282424, 275438]::integer[], 275438, 282424, '2026-09-16T18:01:03.000Z', 'finished', '1-0', 'checkmate', 1500, 1500, 16, -16, '2026-09-16T18:00:00.000Z', '2026-09-16T18:01:03.000Z'
